@@ -6,7 +6,7 @@
       "name": "bun",
       "dependencies": {
         "prettier": "^3.7.3",
-        "z3-solver": "^4.15.4",
+        "z3-solver": "^5.5.0",
       },
       "devDependencies": {
         "@types/bun": "latest",
@@ -33,6 +33,6 @@
 
     "undici-types": ["undici-types@7.16.0", "", {}, "sha512-Zz+aZWSj8LE6zoxD+xrjh4VfkIG8Ya6LvYkZqtUQGJPZjYl53ypCaUwWqo7eI0x66KBGeRo+mlBEkMSeSZ38Nw=="],
 
-    "z3-solver": ["z3-solver@4.15.4", "", { "dependencies": { "async-mutex": "^0.3.2" } }, "sha512-Tcv55+k5VsPQEX7R3gIu5ieUeLp9fP1r+8+c85dQORj/v4Fy+LvOzVzZZtg4mJjUgfIhGCg6ZfAeiUiUxDPRVg=="],
+    "z3-solver": ["z3-solver@5.5.0", "", { "dependencies": { "async-mutex": "^0.3.2" } }, "sha512-veHTRw8nhnR/oTEUofs1w5/VlKSsyMTI0BVC4afAJPQXPJPTerZrru8uAtOmNRW8snSEdKiTKrAm3qWFhgbEFg=="],
   }
 }
