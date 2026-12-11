@@ -52,7 +52,7 @@ export const partTwo = (input: string) => {
   const lines = map.length;
   const columns = map[0].length;
 
-  //   printMap(map);
+  printMap(map);
 
   let sqrs = 0;
   for (let l = 0; l < lines; l++) {
@@ -68,12 +68,12 @@ export const partTwo = (input: string) => {
             const deltaL = ll - l;
             if (map[l + deltaC]?.[c - deltaL] == "#" && map[l + deltaC + deltaL]?.[c + deltaC - deltaL] == "#") {
               sqrs++;
-              //   printMap(map, [
-              //     [l, c],
-              //     [ll, cc],
-              //     [l + deltaC, c - deltaL],
-              //     [l + deltaC + deltaL, c + deltaC],
-              //   ]);
+              printMap(map, [
+                [l, c],
+                [ll, cc],
+                [l + deltaC, c - deltaL],
+                [l + deltaC + deltaL, c + deltaC - deltaL],
+              ]);
             }
           }
         }
